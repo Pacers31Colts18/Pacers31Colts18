@@ -12,6 +12,12 @@ I'm a Sr. Endpoint Engineer focusing on Microsoft technologies. Looking to drive
 
 I'm a Sr. Endpoint Engineer focusing on modern endpoint technologies. My main focus is on Intune, ConfigMgr, Entra, Azure, and Active Directory.
 
+### Sites
+| URL                                          | Description                                                      |
+|----------------------------------------------|------------------------------------------------------------------|
+| [JoeLoveless.com](https://joeloveless.com)   | My personal blog                                                 |
+| [EndpointFeed.com](https://endpointfeed.com) | RSS aggregator site for endpoint community blog posts, news, etc.|
+
 ## My skills 📜
 
 ### Scripting Languages
@@ -49,8 +55,10 @@ I'm a Sr. Endpoint Engineer focusing on modern endpoint technologies. My main fo
 
 | Language      | Proficiency                                                               |
 | ------------- | ------------------------------------------------------------------------- |
-| English         | Native language                                                           |
+| English         | Native language                                                         |
 
 ## What I'm currently learning 📚
 
 - AZ-104
+- Python
+- KQL
