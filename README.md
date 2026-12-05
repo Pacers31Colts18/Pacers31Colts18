@@ -1,6 +1,6 @@
 # Hi everyone :wave:
 
-I'm a Sr. Endpoint Engineer focusing on Microsoft technologies. Looking to drive modern solutions forward using modern technologies.
+I'm a Lead Endpoint Engineer focusing on Microsoft technologies. Looking to drive modern solutions forward using modern technologies.
 
 ## Quick overview
 
@@ -13,16 +13,17 @@ I'm a Sr. Endpoint Engineer focusing on Microsoft technologies. Looking to drive
 I'm a Sr. Endpoint Engineer focusing on modern endpoint technologies. My main focus is on Intune, ConfigMgr, Entra, Azure, and Active Directory.
 
 ### Sites
-| URL                                          | Description                                                      |
-|----------------------------------------------|------------------------------------------------------------------|
-| [JoeLoveless.com](https://joeloveless.com)   | My personal blog                                                 |
-| [EndpointFeed.com](https://endpointfeed.com) | RSS aggregator site for endpoint community blog posts, news, etc.|
+| URL                                          | Description                                                                        |
+|----------------------------------------------|------------------------------------------------------------------------------------|
+| [JoeLoveless.com](https://joeloveless.com)   | My personal blog                                                                   |
+| [EndpointFeed.com](https://endpointfeed.com) | RSS aggregator site for endpoint community blog posts, news, etc.                  |
+| [Maester Packs](https://packs.maester.cloud/publishers/pacers31colts18) | Maester Packs I have created for endpoint configuration |
 
 ## My skills 📜
 
 ### Scripting Languages
 
-- Powershell
+- PowerShell
 - Microsoft Graph
 
 ### Scripting Technology
