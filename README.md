@@ -10,14 +10,15 @@ I'm a Lead Endpoint Engineer focusing on Microsoft technologies. Looking to driv
 
 ### What I do
 
-I'm a Sr. Endpoint Engineer focusing on modern endpoint technologies. My main focus is on Intune, ConfigMgr, Entra, Azure, and Active Directory.
+My main focus is on Intune, ConfigMgr, Entra, Azure, and Active Directory.
 
 ### Sites
-| URL                                          | Description                                                                        |
-|----------------------------------------------|------------------------------------------------------------------------------------|
-| [JoeLoveless.com](https://joeloveless.com)   | My personal blog                                                                   |
-| [EndpointFeed.com](https://endpointfeed.com) | RSS aggregator site for endpoint community blog posts, news, etc.                  |
-| [Maester Packs](https://packs.maester.cloud/publishers/pacers31colts18) | Maester Packs I have created for endpoint configuration |
+| URL                                                                     | Description                                                       |
+|-------------------------------------------------------------------------|-------------------------------------------------------------------|
+| [JoeLoveless.com](https://joeloveless.com)                              | My personal blog                                                  |
+| [EndpointFeed.com](https://endpointfeed.com)                            | RSS aggregator site for endpoint community blog posts, news, etc. |
+| [EndpointBaseline.com](https://endpointbaseline.com)                    | Compare multiple baselines/frameworks against each other.         |
+| [Maester Packs](https://packs.maester.cloud/publishers/pacers31colts18) | Maester Packs I have created for endpoint configuration           |
 
 ## My skills 📜
 
